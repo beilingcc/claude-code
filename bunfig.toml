@@ -1,0 +1,9 @@
+[run]
+preload = ["./shims/preload.ts"]
+
+[install]
+peer = false
+
+[resolve]
+# Map 'src/' path prefix to local source
+conditions = ["module", "import", "default"]

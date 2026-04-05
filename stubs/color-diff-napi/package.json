@@ -1,0 +1,6 @@
+{
+  "name": "color-diff-napi",
+  "version": "0.0.1-stub",
+  "type": "module",
+  "main": "index.js"
+}
